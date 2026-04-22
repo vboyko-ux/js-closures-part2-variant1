@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Memoization | Вадим Бойко</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚡ ProMemo Library</h1>
+            <p>Практична 9.2 | Просунуті замикання | Розробник: Вадим Бойко</p>
+            <div class="stats-panel">
+                <div class="stat-box">🟢 Hits (з кешу): <span id="hitsCount">0</span></div>
+                <div class="stat-box">🔴 Misses (нові): <span id="missesCount">0</span></div>
+            </div>
+        </header>
+
+        <div class="grid">
+            <div class="card">
+                <h2>1. Fibonacci Benchmark (LRU Cache)</h2>
+                <p>Обчислення 40-го числа Фібоначчі.</p>
+                <button id="btnFibNormal" class="btn-danger">Без кешу (Гальмує)</button>
+                <button id="btnFibMemo" class="btn-success">З кешем (Миттєво)</button>
+                <pre id="outFib" class="output">-</pre>
+            </div>
+
+            <div class="card">
+                <h2>2. Custom Key (memoizeWith)</h2>
+                <p>Кешування об'єктів за полем 'id'.</p>
+                <button id="btnObjCache">Обробити User ID: 1</button>
+                <pre id="outObj" class="output">-</pre>
+            </div>
+
+            <div class="card">
+                <h2>3. Async API (memoizeAsync)</h2>
+                <p>Симуляція запиту на сервер (затримка 1.5с).</p>
+                <button id="btnApi">Fetch Data</button>
+                <pre id="outApi" class="output">-</pre>
+            </div>
+
+            <div class="card">
+                <h2>4. TTL Expiring Cache</h2>
+                <p>Кеш живе рівно 3 секунди.</p>
+                <button id="btnTtl">Get Time Data</button>
+                <pre id="outTtl" class="output">-</pre>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
